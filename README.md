@@ -4,18 +4,19 @@ A repository of proof-of-concept files demonstrating disclosed and patched vulne
 
 Each POC is custom crafted with dedicated generation scripts to trigger specific bugs, covering both CVE-numbered and unnumbered vulnerabilities.
 
-For detailed vulnerability analysis, see [my research notes](https://13m0n4de.vercel.app/sec/vulns/pngcheck/index.html).
+For detailed vulnerability analysis, see [my research notes](https://13m0n4de.pages.dev/security/pngcheck/index.html).
 
 ## Summary
 
-| Directory                           | Type                     | Description                                                   | Version  |
-| ----------------------------------- | ------------------------ | ------------------------------------------------------------- | -------- |
-| [vulns-3.0.1](./vulns-3.0.1/)       | Buffer Over-read         | LOOP chunk: unchecked chunk size                              | \<=3.0.1 |
-| [vulns-3.0.0](./vulns-3.0.0/)       | Buffer Over-read         | PPLT chunk: first_idx/last_idx handling error                 | \<=3.0.0 |
-| [vulns-2.4.0](./vulns-2.4.0/)       | Null-pointer Dereference | sCAL chunk: invalid pointer access                            | \<=2.4.0 |
-| [vulns-2.4.0](./vulns-2.4.0/)       | Buffer Over-read         | MNG chunks: buffer over-read in 10 chunk types                | \<=2.4.0 |
-| [CVE-2020-35511](./CVE-2020-35511/) | Buffer Over-read         | print_buffer(): insufficient size validation                  | \<=2.4.0 |
-| [CVE-2020-27818](./CVE-2020-27818/) | Out-of-bounds Read       | check_chunk_name(): negative array index from char conversion | \<=2.4.0 |
+| Directory                             | Type                     | Description                                                   | Version |
+| ------------------------------------- | ------------------------ | ------------------------------------------------------------- | ------- |
+| [vulns-3.0.1](./vulns-3.0.1/)         | Buffer Over-read         | LOOP chunk: unchecked chunk size                              | <=3.0.1 |
+| [vulns-3.0.0](./vulns-3.0.0/)         | Buffer Over-read         | PPLT chunk: first_idx/last_idx handling error                 | <=3.0.0 |
+| [vulns-2.4.0](./vulns-2.4.0/)         | Null-pointer Dereference | sCAL chunk: invalid pointer access                            | <=2.4.0 |
+| [vulns-2.4.0](./vulns-2.4.0/)         | Buffer Over-read         | MNG chunks: buffer over-read in 10 chunk types                | <=2.4.0 |
+| [CVE-2020-35511](./CVE-2020-35511/)   | Buffer Over-read         | sPLT chunk: contents printing ignores declared entry size     | <=2.4.0 |
+| [CNVD-2020-69470](./CNVD-2020-69470/) | Buffer Over-read         | print_buffer(): insufficient size validation                  | <=2.4.0 |
+| [CVE-2020-27818](./CVE-2020-27818/)   | Out-of-bounds Read       | check_chunk_name(): negative array index from char conversion | <=2.4.0 |
 
 Note that some vulnerability types may differ from their CVE descriptions or official classifications. These are subjective categorizations.
 
