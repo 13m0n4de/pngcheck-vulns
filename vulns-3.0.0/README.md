@@ -8,13 +8,13 @@ Two buffer over-read found in pngcheck 3.0.0.
 ## POC Files
 
 - poc images:
-    - [poc-loop.mng](./poc-loop.mng)
-    - [poc-pplt.mng](./poc-pplt.mng)
+  - [poc-loop.mng](./poc-loop.mng)
+  - [poc-pplt.mng](./poc-pplt.mng)
 - generator script: [poc.py](./poc.py)
 
 ## Usage
 
-```
+```text
 # generate POCs
 python poc.py all
 
@@ -22,7 +22,3 @@ python poc.py all
 pngcheck -v poc-loop.mng
 pngcheck poc-pplt.mng
 ```
-
-## Note on sPLT Vulnerability
-
-Although the official security advisory mentions a vulnerability in the sPLT chunk, it is difficult to exploit in practice due to the constraints of `toread` size limits and the requirement that `remainder` must be exactly divisible by `entry_sz`.

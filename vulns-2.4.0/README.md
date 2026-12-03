@@ -8,23 +8,23 @@ Multiple vulnerabilities found in pngcheck 2.4.0, including:
 ## POC Files
 
 - buffer out-of-bounds:
-    - [poc-dbyk.mng](./poc-dbyk.mng)
-    - [poc-disc.mng](./poc-disc.mng)
-    - [poc-drop.mng](./poc-drop.mng)
-    - [poc-loop.mng](./poc-loop.mng)
-    - [poc-need.mng](./poc-need.mng)
-    - [poc-ordr.mng](./poc-ordr.mng)
-    - [poc-past.mng](./poc-past.mng)
-    - [poc-pplt.mng](./poc-pplt.mng)
-    - [poc-save.mng](./poc-save.mng)
-    - [poc-seek.mng](./poc-seek.mng)
+  - [poc-dbyk.mng](./poc-dbyk.mng)
+  - [poc-disc.mng](./poc-disc.mng)
+  - [poc-drop.mng](./poc-drop.mng)
+  - [poc-loop.mng](./poc-loop.mng)
+  - [poc-need.mng](./poc-need.mng)
+  - [poc-ordr.mng](./poc-ordr.mng)
+  - [poc-past.mng](./poc-past.mng)
+  - [poc-pplt.mng](./poc-pplt.mng)
+  - [poc-save.mng](./poc-save.mng)
+  - [poc-seek.mng](./poc-seek.mng)
 - null-pointer dereference:
-    - [poc-scal.png](./poc-scal.png)
+  - [poc-scal.png](./poc-scal.png)
 - generator script: [poc.py](./poc.py)
 
 ## Usage
 
-```
+```text
 # generate POCs
 python poc.py all
 
